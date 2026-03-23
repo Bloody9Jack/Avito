@@ -1,0 +1,41 @@
+.app-shell {
+  padding: 32px 20px 48px;
+}
+
+.page-surface {
+  width: min(100%, var(--container-width));
+  margin: 0 auto;
+  padding: 34px 34px 40px;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  box-shadow: var(--shadow-lg);
+}
+
+.page-surface--compact {
+  max-width: 760px;
+}
+
+.page-surface--listing {
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 18px 14px 30px;
+  }
+
+  .page-surface {
+    padding: 22px 18px 24px;
+    border-radius: 24px;
+  }
+
+  .page-surface--listing {
+    padding: 0;
+    border-radius: 0;
+  }
+}

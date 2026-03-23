@@ -1,0 +1,127 @@
+.page-surface--listing .page-topbar {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.page-surface--listing .page-topbar__meta {
+  gap: 6px;
+}
+
+.page-surface--listing .page-title {
+  font-size: clamp(2rem, 1.75rem + 0.7vw, 2.5rem);
+  letter-spacing: -0.03em;
+}
+
+.page-surface--listing .page-subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 24px;
+  padding: 16px 18px;
+  border: 1px solid var(--stroke);
+  border-radius: 24px;
+  background: var(--surface-strong);
+}
+
+.toolbar__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.toolbar__search {
+  flex: 1 1 auto;
+}
+
+.toolbar__controls {
+  justify-content: flex-end;
+  flex: 0 0 auto;
+}
+
+.ads-layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 22px;
+  margin-top: 24px;
+  align-items: start;
+}
+
+.ads-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.ad-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ad-grid--list {
+  grid-template-columns: 1fr;
+}
+
+@media (max-width: 1460px) {
+  .ad-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1260px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .toolbar__controls {
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .ad-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1100px) {
+  .ads-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .toolbar__row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .toolbar__controls {
+    justify-content: flex-start;
+  }
+
+  .ad-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .toolbar {
+    padding: 14px;
+    border-radius: 20px;
+  }
+
+  .page-surface--listing .page-title {
+    font-size: 2rem;
+  }
+
+  .ad-grid {
+    grid-template-columns: 1fr;
+  }
+}

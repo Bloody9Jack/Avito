@@ -1,29 +1,28 @@
 {
-  "name": "historical-dates-timeline",
+  "name": "ads-assistant",
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "webpack serve --mode development --open",
-    "build": "webpack --mode production"
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "start:server": "port=8080 npm --prefix server start"
   },
   "dependencies": {
-    "gsap": "^3.14.2",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "swiper": "^12.1.2"
+    "react-router-dom": "^6.30.1"
   },
   "devDependencies": {
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "css-loader": "^7.1.4",
-    "html-webpack-plugin": "5",
+    "@vitejs/plugin-react": "^5.0.4",
     "sass": "^1.98.0",
-    "sass-loader": "^16.0.7",
-    "style-loader": "^4.0.0",
-    "ts-loader": "^9.5.4",
     "typescript": "^5.9.3",
-    "webpack": "5",
-    "webpack-cli": "5",
-    "webpack-dev-server": "5"
+    "vite": "^7.1.10",
+    "vitest": "^4.1.0"
   }
 }
